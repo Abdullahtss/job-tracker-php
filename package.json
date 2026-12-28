@@ -1,0 +1,10 @@
+{
+  "name": "job-tracker-php",
+  "private": true,
+  "scripts": {
+    "build": "coffee --compile --output public/js assets/app.coffee"
+  },
+  "devDependencies": {
+    "coffeescript": "2.7.1"
+  }
+}
